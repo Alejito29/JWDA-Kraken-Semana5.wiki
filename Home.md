@@ -1,1 +1,2 @@
-Welcome to the JWDA-Kraken-Semana5 wiki!
+###Pros y Contras de Kraken
+(Pros y contras de karen)
