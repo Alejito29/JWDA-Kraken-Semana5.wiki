@@ -16,7 +16,7 @@
 
 | Pros | Contras | 
 | ------------ | --------------------------------------------------- | 
-| Ofrece ventajas para la localizar elementos debido a que está basado en Selenium WebDriver | Requiere configurar bastantes herramientas para el funcionamiento                      | |
+| Tiene su propia interfaz llamada Backstop.js|La interfaz deberia tener opciones de parametrizacion que permita modificar la visualizacion             | Tiene |
 | Desarrollado con un lenguaje que ofrece bastante soporte a incidentes y bugs | Poca documentacion sobre el framework                      | |
 | La captura de imágenes es interesante, así como el informe que genera | No hay comunidad de ayuda ni grupos de soporte para poder presentar la herramienta ante un cliente  | |
 | Se pueden crear nuevos pasos personalizados según lo requiera la aplicación sobre la cual se ejecutarán las pruebas |El reporte de los casos fallidos no es muy claro en la consola en la cual se ejecutan||
