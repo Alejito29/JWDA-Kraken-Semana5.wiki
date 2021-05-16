@@ -1,3 +1,4 @@
+**Pros y Contras de Kraken**
 
 | Pros | Contras | 
 | ------------ | --------------------------------------------------- | 
@@ -34,8 +35,8 @@
 | Permite encontrar las diferencias entre dos imagenes | Toma bastante tiempo para procesar las imagenes                       | |
 | Esta soportado con un lenguaje que ofrece ventajas y facilidades | El codigo tiene poco soporte por la comunidad                      | |
 | Es intuitivo  el codigo para la implementacion | Falta un poco mas de reconocimiento frente a la comunidad para presentarlo como una opcion  | |
-| El codigo es ajustable a la necesidad permitiendo incrustar linea de codigo personalizadas | Le falta una interfaz grafica ||
-| Las funcionalidades basadas en Selenium WebDriver para la creación de los pasos cuentan con documentación en la web para el lenguaje Ruby|La generación de nombres aleatorios en las carpetas que contienen los reportes de resultados, hace difícil la búsqueda de una prueba en específico| |
-|No presenta problemas para localizar elementos que no estén visibles en la pantalla y no es necesario insertar pasos de scroll para ejecutar acciones sobre estos elementos| Realizar una grabación de las pruebas durante su ejecución sobre el navegador podría mejorar la experiencia al usar la herramienta. | |
-|Las pruebas se ejecutan rápidamente|Requiere de muchos recursos computacionales que no siempre podrían tenerse disponibles||
-|La redacción de los escenarios de prueba es relativamente fácil aunque se tenga poca experiencia en la elaboración de pruebas |Las instrucciones manuales se vuelven complicadas ya que son en un lenguaje especifico, Ruby|
+| El codigo  es ajustable a la necesidad permitiendo incrustar linea de codigo personalizadas | Le falta una interfaz grafica ||
+| Tiene las lineas y funcionalidades basicas para el correcto funcionamiento |Deberia tener soporte para otros lenguajes de desarollo | |
+|No presenta problemas para comprar imagenes que tengan poca resolucion y contenido | Cuando la imagen tiene saturacion y bastante contenido tiene problemas para encontrar con exactitud diferencias| |
+|Puede comparar imagenes por parte separadas a traves de regiones y limitaciones |Deberia tener las opciones que le permita verificar por que opciones pudiera comparar ejemplo por pixeles, por resolucion||
+|No requiere complejas librerias para la ejecucion  |Tiene limitaciones en la instalaciones debido a que se debe hacer con node si o si|
