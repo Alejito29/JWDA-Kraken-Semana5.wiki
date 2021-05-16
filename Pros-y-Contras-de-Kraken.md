@@ -12,29 +12,3 @@
 |La redacción de los escenarios de prueba es relativamente fácil aunque se tenga poca experiencia en la elaboración de pruebas |Las instrucciones manuales se vuelven complicadas ya que son en un lenguaje especifico, Ruby|
 
 
-**Pros y Contras de Backstop JS**
-
-| Pros | Contras | 
-| ------------ | --------------------------------------------------- | 
-| Tiene su propia interfaz llamada Backstop.js | La interfaz deberia tener opciones de parametrizacion que permita modificar la visualizacion                   
-| Tiene la posibilidad de integrarse con otros  plugins.  | Deberia tener soporte para otros lenguajes.| |
-| El lenguaje tiene bastante soporte por la comunidad | El framework no tiene suficiente reconocimiento por la comunidad para presentarlo a un cliente | |
-| Puede tomar una imagen con exactitud por su contraste y precision | Tiene una deficiencia en la comparacion porque compara a traves de pixeles.| |
-| Se puede integrar con docker | Deberia poder integrarse con otras herramientas de integracion continua| |
-| Las configuraciones para el arranque inicial del proyecto no toma tiempo aun no siendo claro el readme. | El readme es un poco confuso en los pasos de set up.| |
-
-
-
-
-**Pros y Contras de Resemble JS**
-
-| Pros | Contras | 
-| ------------ | --------------------------------------------------- | 
-| Permite encontrar las diferencias entre dos imagenes | Toma bastante tiempo para procesar las imagenes                       | |
-| Esta soportado con un lenguaje que ofrece ventajas y facilidades | El codigo tiene poco soporte por la comunidad                      | |
-| Es intuitivo  el codigo para la implementacion | Falta un poco mas de reconocimiento frente a la comunidad para presentarlo como una opcion  | |
-| El codigo  es ajustable a la necesidad permitiendo incrustar linea de codigo personalizadas | Le falta una interfaz grafica ||
-| Tiene las lineas y funcionalidades basicas para el correcto funcionamiento |Deberia tener soporte para otros lenguajes de desarollo | |
-|No presenta problemas para comprar imagenes que tengan poca resolucion y contenido | Cuando la imagen tiene saturacion y bastante contenido tiene problemas para encontrar con exactitud diferencias| |
-|Puede comparar imagenes por parte separadas a traves de regiones y limitaciones |Deberia tener las opciones que le permita verificar por que opciones pudiera comparar ejemplo por pixeles, por resolucion||
-|No requiere complejas librerias para la ejecucion  |Tiene limitaciones en la instalaciones debido a que se debe hacer con node si o si|
