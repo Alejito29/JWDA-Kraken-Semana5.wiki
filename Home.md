@@ -2,9 +2,9 @@
 
 #### [Pros y Contras de Kraken](Pros-y-Contras-de-kraken)
 
-#### [Pros y Contras de resemble js](Pros-y-Contras-de-resemble-js)
+#### [Pros y Contras de Resemble js](Pros-y-Contras-de-resemble-js)
 
-#### [Pros y Contras de backstop js](Pros-y-Contras-de-backstop-js)
+#### [Pros y Contras de Backstop js](Pros-y-Contras-de-backstop-js)
 
 ## Integrantes
 
