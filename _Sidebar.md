@@ -5,8 +5,8 @@
 * [Pros y Contras](Pros-y-Contras-de-Kraken)
 -----------
 #### Resemble js
-* [Pros y Contras](Pros-y-Contras-de-Resemblejs)
+* [Pros y Contras](Pros-y-Contras-de-Resemble-js)
 -----------
 #### Backstop js
-* [Pros y Contras](Pros-y-Contras-de-backstopjs)
+* [Pros y Contras](Pros-y-Contras-de-backstop-js)
 -----------
