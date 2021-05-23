@@ -29,6 +29,14 @@ Despues de la ejecucion del programa
 
 En caso que desen revisar el codigo fuente generado lo pueden encontrar aca **https://github.com/Alejito29/JWDA-Java-Semana7**
 
+## Video de explicacion 
+
+En este enlace podran encontrar un pequeño video donde explicamos la forma de  generar los datos antes de ejecutar los test de forma apriori
+
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/w_gonzalezg_uniandes_edu_co/ETYtwFw3lEFLjWN-SzKbImQBu4IktCsbP3a2f1IC2nfqHw?e=L7I2kB
+
+
 ### Oráculos
 
 Para los escenarios de "Editar título y descripción en Configuración General" se usaron las siguientes validaciones:
