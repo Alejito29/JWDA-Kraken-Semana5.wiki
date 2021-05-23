@@ -12,5 +12,5 @@
 -----------
 
 #### Pool de datos
-* [Pros y Contras](Pros-y-Contras-de-backstop-js)
+* [Pool de datos Apriori](Pros-y-Contras-de-backstop-js)
 -----------
