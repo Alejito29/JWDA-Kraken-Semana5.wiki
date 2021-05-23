@@ -186,6 +186,10 @@ List<Login> loginAleatoria = new ArrayList<>();
 
 ### Oráculos
 
+Se realizó una validación de los límites de algunos de los escenarios de pruebas para la defición del oráculo, los cuales se muestran en la siguiente tabla
+
+![image](https://user-images.githubusercontent.com/78655008/119274359-1b935280-bbd5-11eb-858b-2be6cd491b64.png)
+
 
 
 
