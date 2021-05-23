@@ -13,6 +13,6 @@
 
 #### Pool de datos
 * [Pool de datos Apriori](Pool-de-datos-Apriori)
-* [Pool de datos pseudo-aleatorio dinámico](Pool-de-datos-pseudo)
+* [Pool de datos pseudo-aleatorio dinámico](Pool-de-datos-pseudo-aleatorio-dinámico)
 * [Aleatorio](Aleatorio)
 -----------
