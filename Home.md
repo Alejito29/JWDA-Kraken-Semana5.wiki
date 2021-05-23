@@ -6,7 +6,11 @@
 
 #### [Pros y Contras de Backstop js](Pros-y-Contras-de-backstop-js)
 
+### Generación de datos
+
 #### [Pool-de-datos-Apriori](Pool-de-datos-Apriori)
+#### [Pool de datos pseudo-aleatorio dinámico](Pool-de-datos-pseudo-aleatorio-dinámico)
+#### [Aleatorio](Aleatorio)
 
 
 ## Integrantes
