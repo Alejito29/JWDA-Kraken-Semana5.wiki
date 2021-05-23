@@ -46,6 +46,7 @@ Este proyecto fue desarrollado con java 1.7 y maven, una ves clone el repo **htt
 
 * Ahora en la clase **Utilities** esta todas las funcionalidades genericas que empleamos para crear los archivos, leer el archivo, crear los modelos y entidades
 
+![Utilitdades](https://user-images.githubusercontent.com/78820446/119270724-a703e800-bbc3-11eb-9e45-f813861b1ee5.JPG)
 
 
 ### Oráculos
