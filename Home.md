@@ -6,7 +6,7 @@
 
 #### [Pros y Contras de Backstop js](Pros-y-Contras-de-backstop-js)
 
-#### Generacion de datos
+#### [Pool-de-datos-Apriori](Apriori)
 
 
 ## Integrantes
