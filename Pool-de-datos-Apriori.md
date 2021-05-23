@@ -39,17 +39,6 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/w_gonzalezg_uniandes_edu_co/ET
 
 ### Oráculos
 
-Para los escenarios de "Editar título y descripción en Configuración General" se usaron las siguientes validaciones:
-
-![image](https://user-images.githubusercontent.com/78829003/119240095-461cd700-bb13-11eb-8f25-19f1629c00dc.png)
-
-En verde se señalan los escenarios que se espera que pasen y en rojo los escenarios que se espera que fallen.
-
-Para los escenarios de "Editar Lenguaje en Configuración General" se usaron las siguientes validaciones:
-
-![image](https://user-images.githubusercontent.com/78829003/119240113-6351a580-bb13-11eb-98d9-d7fa299a77cc.png)
-
-En verde se señalan los escenarios que se espera que pasen y en rojo los escenarios que se espera que fallen.
 
 
 
