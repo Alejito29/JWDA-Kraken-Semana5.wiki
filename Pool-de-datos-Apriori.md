@@ -52,6 +52,13 @@ Este proyecto fue desarrollado con java 1.7 y maven, una ves clone el repo **htt
 
 ![modelo](https://user-images.githubusercontent.com/78820446/119270751-c9960100-bbc3-11eb-813f-a453b65d78a0.JPG)
 
+* En la clase Generador van encontrar la logica y el formulario creado 
+
+![Generadir](https://user-images.githubusercontent.com/78820446/119270792-0104ad80-bbc4-11eb-85c2-91349bc3d1ea.JPG)
+
+De esta parte  el metodo donde se crean las funcionalidades y se valdian los diferentes casos son los siguientes 
+
+
 
 ### Oráculos
 
