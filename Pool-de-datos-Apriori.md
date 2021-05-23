@@ -8,12 +8,19 @@ La generación de datos para cada uno de los escenarios se llevó a cabo usando 
 
 La herramienta le permite escoger la opcion entre 1 a 15 generaciones, en base al dataset alojado en la ruta **Data\login_with_incorrect_user_and_password\Pool-datos** de cada test
 
+![Ejemplo](https://user-images.githubusercontent.com/78820446/119267459-520ca580-bbb4-11eb-9582-c55947a82207.JPG)
 
 
 
 ### Formato de archivos de datos
 
-Ambos archivos de datos se generaron en formato JSON y se guardaron en la carpeta **data** que se encuentra dentro de la carpeta **cypress**. Posteriormente fueron importados en el archivo **manage-general-settings.spec.js**.
+Ambos archivos de datos se generaron en formato JSON y se guardaron en la carpeta **data** que se encuentra dentro de la carpeta **Kraken  del proyecto**. Posteriormente fueron leidos por el programa para generar los archivos y modificar la informacion con la data obtenida.
+
+Archivo de configuracion **Config.Properties** En este caso archivo se ubica las propiedades que van ser modificadas acorde  con el test escogido, adicional los parametros.
+
+
+
+
 
 ### Oráculos
 
