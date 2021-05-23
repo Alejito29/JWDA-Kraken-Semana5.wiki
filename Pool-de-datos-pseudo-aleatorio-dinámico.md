@@ -18,7 +18,7 @@ El script **readmockaroo.py** consulta los datos de la API, lee la información 
 
 ### Formato de archivos de datos
 
-A continuación se muestra un ejemplo del archivo "kraken_properties_mockaroo.json", el cual se modifica cada que hace un llamado al script "readmockaroo.py"
+A continuación se muestra un ejemplo del archivo "kraken_properties_mockaroo.json", el cual se modifica cada que hace un llamado al script "readmockaroo.py" con el comando **python3 readmockaroo.py**
 
 ![image](https://user-images.githubusercontent.com/78655008/119274338-fc94c080-bbd4-11eb-8098-a4376a39c9db.png)
 
