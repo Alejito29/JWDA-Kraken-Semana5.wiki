@@ -18,12 +18,13 @@ En este pantallazo evidenciamos los diferentes tipos aleatorios que podremos ten
 
 Funcionalidad donde se creaba la aleatoridad de datos
 
+![Codigo random](https://user-images.githubusercontent.com/78820446/119270425-445e1c80-bbc2-11eb-8b6a-a854dcd3af22.JPG)
 
 
 
 ## Video de explicacion 
 
-En este enlace podran encontrar un pequeño video donde explicamos la forma de  generar los datos antes de ejecutar los test de forma apriori
+En este enlace podran encontrar un pequeño video donde explicamos la forma de  generar los datos antes de ejecutar los test de las diferentes formas
 
 
 https://uniandes-my.sharepoint.com/:v:/g/personal/w_gonzalezg_uniandes_edu_co/ETYtwFw3lEFLjWN-SzKbImQBu4IktCsbP3a2f1IC2nfqHw?e=L7I2kB
