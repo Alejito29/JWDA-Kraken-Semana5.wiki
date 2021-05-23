@@ -48,10 +48,25 @@ Funcionalidad donde se creaba la aleatoridad de datos
 
 
 
+
+## Pasos para ejecutar el Generador.jar
+
+* Clonar el repositorio **https://github.com/Alejito29/JWDA-Kraken-Semana5**
+
+* Ubicarse en la rama **feature/ag_kraken_data**
+
+* Abrir el ejecutable **Generador.jar** que se encuentra en la raiz del proyecto, en caso de ser sistema operativo linux debe ejecutarlo con la terminal, si es mac o windows unicamente debe darle doble click, como requisito es necesario que tenga instalado JAVA  1.7.
+
+![Evidenica jar2](https://user-images.githubusercontent.com/78820446/119274217-70829900-bbd4-11eb-989e-1825cb0150da.png)
+
+
+* Por ultimo debe escoger el nombre del test, cuantas veces se va repetir la creacion y quetipo de dato desea. Con el jar podra crear diferentes tipos de datos, en este caso usted define cuanto dataset desea generar, aunque si genera el maximo cubriria los casos solicitados solo que se demoraria la ejecucion.
+
+ ![Evidenica jar](https://user-images.githubusercontent.com/78820446/119274137-1bdf1e00-bbd4-11eb-9f1e-ab7cb971bb13.png)
+
 ## Video de explicacion 
 
-En este enlace podran encontrar un pequeño video donde explicamos la forma de  generar los datos antes de ejecutar los test de las diferentes formas
-
+En este enlace podrán encontrar un pequeño video donde explicamos la forma de  generar los datos antes de ejecutar los test de las diferentes formas
 
 https://uniandes-my.sharepoint.com/:v:/g/personal/w_gonzalezg_uniandes_edu_co/ETYtwFw3lEFLjWN-SzKbImQBu4IktCsbP3a2f1IC2nfqHw?e=L7I2kB
 
