@@ -35,6 +35,17 @@ En este enlace podrán encontrar un pequeño video donde explicamos la forma de 
 
 https://uniandes-my.sharepoint.com/:v:/g/personal/w_gonzalezg_uniandes_edu_co/ETYtwFw3lEFLjWN-SzKbImQBu4IktCsbP3a2f1IC2nfqHw?e=L7I2kB
 
+## Pasos para ejecutar el Generador.jar
+
+* Clonar el repositorio **https://github.com/Alejito29/JWDA-Kraken-Semana5**
+
+* Ubicarse en la rama **feature/ag_kraken_data**
+
+* Abrir el ejecutable **Generador.jar** que se encuentra en la raiz del proyecto, en caso de ser sistema operativo linux debe ejecutarlo con la terminal, si es mac o windows unicamente debe darle doble click, como requisito es necesario que tenga instalado JAVA  1.7.
+
+* Por ultimo debe escoger el nombre del test, cuantas veces se va repetir la creacion y quetipo de dato desea. Con el jar podra crear diferentes tipos de datos, en este caso usted define cuanto dataset desea generar.
+
+ 
 
 ## Explicacion del codigo creado 
 
