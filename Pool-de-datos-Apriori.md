@@ -16,7 +16,7 @@ La herramienta le permite escoger la opcion entre 1 a 15 generaciones, en base a
 
 Ambos archivos de datos se generaron en formato JSON y se guardaron en la carpeta **data** que se encuentra dentro de la carpeta **Kraken  del proyecto**. Posteriormente fueron leidos por el programa para generar los archivos y modificar la informacion con la data obtenida.
 
-Archivo de configuracion **Config.Properties** En este caso archivo se ubica las propiedades que van ser modificadas acorde  con el test escogido, adicional los parametros que svan ser reemplazados.
+Archivo de configuracion **Config.Properties** En este caso archivo se ubica las propiedades que van ser modificadas acorde  con el test escogido, adicional los parametros que van ser reemplazados.
 
 ![propertiesJPG](https://user-images.githubusercontent.com/78820446/119267560-d101de00-bbb4-11eb-8e49-357d2307a28b.JPG)
 
