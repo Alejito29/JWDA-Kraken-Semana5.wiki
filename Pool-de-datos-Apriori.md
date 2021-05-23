@@ -36,6 +36,13 @@ En este enlace podran encontrar un pequeño video donde explicamos la forma de  
 https://uniandes-my.sharepoint.com/:v:/g/personal/w_gonzalezg_uniandes_edu_co/ETYtwFw3lEFLjWN-SzKbImQBu4IktCsbP3a2f1IC2nfqHw?e=L7I2kB
 
 
+## Explicacion del codigo creado 
+
+Este proyecto fue desarrollado con java 1.7 y maven, una ves clone el repo **https://github.com/Alejito29/JWDA-Java-Semana7** van encontrar lo siguiente 
+
+* Aca esta el pom con las librerias empleadas
+
+
 ### Oráculos
 
 
