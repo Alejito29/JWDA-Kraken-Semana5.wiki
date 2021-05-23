@@ -12,7 +12,14 @@ La herramienta le permite escoger la opcion entre 1 a 15 generaciones, en base a
 
 ### Codigo que empleamos para generar la aleatoridad 
 
-En este pantallazo evidenciamos 
+En este pantallazo evidenciamos los diferentes tipos aleatorios que podremos tener con PodamFactory , en el cual eran remplazados cada campo invocando cada funcionalidad.
+
+![Aleatoriedad](https://user-images.githubusercontent.com/78820446/119270370-fba66380-bbc1-11eb-971d-3d6a73cd4b50.JPG)
+
+Funcionalidad donde se creaba la aleatoridad de datos
+
+
+
 
 ## Video de explicacion 
 
