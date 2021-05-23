@@ -58,6 +58,8 @@ Este proyecto fue desarrollado con java 1.7 y maven, una ves clone el repo **htt
 
 De esta parte  el metodo donde se crean las funcionalidades y se valdian los diferentes casos son los siguientes 
 
+Este metodo (jButton1ActionPerformed) valida la parte cuando le da click en generar y desencadena todo el proceso
+![metodo 1](https://user-images.githubusercontent.com/78820446/119270820-37422d00-bbc4-11eb-80b4-203cd2f17954.JPG)
 
 
 ### Oráculos
