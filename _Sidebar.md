@@ -12,5 +12,5 @@
 -----------
 
 #### Pool de datos
-* [Pool de datos Apriori](Pool de datos apriori)
+* [Pool de datos Apriori](Pool de datos Apriori)
 -----------
