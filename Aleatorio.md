@@ -10,6 +10,32 @@ La herramienta le permite escoger la opcion entre 1 a 15 generaciones, en base a
 
 ![Ejemplo](https://user-images.githubusercontent.com/78820446/119267459-520ca580-bbb4-11eb-9582-c55947a82207.JPG)
 
+En este caso para los que los archivos originales se dejo el faker que usaba el proyecto, ejemplo
+
+Feature: Create a post using new button
+
+```
+  @user1 @web
+  Scenario: As a user I create a post using 'New post' button on posts list
+    Given I set scenario "Post_creation_new_post_button" and version app "3.42.5"
+    Given I navigate to page "http://localhost:2368/ghost/#/signin"
+    Then I enter "Kraken1@gmail.com" into input field having id "ember8"
+    Then I enter "Kraken1*" into input field having id "ember10"
+    Then I click on element having id "ember12"
+    Then I should see text "View site"
+    Then I click on element having xpath "//a[@href='#/posts/']"
+    Then I click on element having css selector ".gh-btn.gh-btn-green.ember-view"
+    Then I enter "" into input field having css selector ".gh-editor-title"
+    Then I enter "$name_2" into input field having css selector ".koenig-editor__editor"
+    Then I enter "$name_1" into input field having css selector ".gh-editor-title"
+    Then I click on element having css selector ".gh-publishmenu-trigger"
+    Then I click on element having css selector ".gh-publishmenu-button"
+    Then I should see text "Saving failed: Title cannot be longer tha 255 characters."
+
+```
+
+Alli evidenciamos faker en la linea **Then I enter "$name_1" into input field having css selector ".gh-editor-title"** y **Then I enter "$name_2" into input field having css selector ".koenig-editor__editor"**
+
 ### Codigo que empleamos para generar la aleatoridad 
 
 En este pantallazo evidenciamos los diferentes tipos aleatorios que podremos tener con PodamFactory , en el cual eran remplazados cada campo invocando cada funcionalidad.
