@@ -42,6 +42,11 @@ Este proyecto fue desarrollado con java 1.7 y maven, una ves clone el repo **htt
 
 * Aca esta el pom con las librerias empleadas
 
+![Codigo ](https://user-images.githubusercontent.com/78820446/119270659-60ae8900-bbc3-11eb-8a78-add2e3e26515.JPG)
+
+* Ahora en la clase **Utilities** esta todas las funcionalidades genericas que empleamos para crear los archivos, leer el archivo, crear los modelos y entidades
+
+
 
 ### Oráculos
 
