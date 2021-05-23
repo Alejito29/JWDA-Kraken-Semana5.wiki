@@ -25,6 +25,8 @@ Antes de la ejecucion del programa
 
 Despues de la ejecucion del programa 
 
+![Despues](https://user-images.githubusercontent.com/78820446/119267709-63a27d00-bbb5-11eb-8c05-b38e4ba2535e.JPG)
+
 
 ### Oráculos
 
