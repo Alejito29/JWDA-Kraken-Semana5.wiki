@@ -61,6 +61,74 @@ De esta parte  el metodo donde se crean las funcionalidades y se valdian los dif
 Este metodo (jButton1ActionPerformed) valida la parte cuando le da click en generar y desencadena todo el proceso
 ![metodo 1](https://user-images.githubusercontent.com/78820446/119270820-37422d00-bbc4-11eb-80b4-203cd2f17954.JPG)
 
+Este metodo valida las opciones digitadas y empieza a crear los datos acorde con lo solicitado 
+
+![Captura2](https://user-images.githubusercontent.com/78820446/119270878-88522100-bbc4-11eb-846d-084b0b3d0dde.JPG)
+
+En el caso de **Pool de datos a-priori** este es el metodo que crea un random y mapea al objeto correspondiente 
+
+Ejemplo login
+
+* **List<Login> data = new Gson().fromJson(getModel(6, "/Pool-datos/"), new TypeToken<List<Login>>() {
+                      }.getType());**
+
+* Metodo que generar random y clase 
+
+  **private String getModel(int random, String folder) throws IOException {
+        int indexFile = (int) (Math.random() * random);
+        String fileRead = pathSystem.endsWith("/")
+                ? (pathSystem + "Data/" + caseTest.getSelectedItem().toString() + folder
+                + caseTest.getSelectedItem().toString() + "_" + indexFile + ".json")
+                : (pathSystem + "/Data/" + caseTest.getSelectedItem().toString() + folder
+                + caseTest.getSelectedItem().toString() + "_" + indexFile + ".json");
+        logger.info("Se va leer el siguiente archivo " + fileRead);
+        return Utilities.readFile(fileRead);
+    }**
+
+En el caso de **Pseudo** este es el metodo que crea las clases haciendo uso de **PodamFactory**
+
+* Esto son los metodos relevantes  que hacen el proceso
+
+**List<Login> dtaLogin = new ArrayList<>();
+                        for (int i = 0; i < Integer.parseInt(iterationsIndex.getSelectedItem().toString()); i++) {
+                            dtaLogin.add(Utilities.generateDataAleatoriaLogin());
+                        }**
+
+**public static Login generateDataAleatoriaLogin() {
+        PodamFactory factory = new PodamFactoryImpl();
+        Login login = factory.manufacturePojo(Login.class);
+        String correo = login.getPassword() + "@gmail.com";
+        login.setUser(correo);
+        return login;
+    }**
+
+En el caso de **Aleatorio** esta son los snipets de codigo que usamos para crear el dato con **PodamFactory**
+
+List<Login> loginAleatoria = new ArrayList<>();
+                        for (int i = 0; i < Integer.parseInt(iterationsIndex.getSelectedItem().toString()); i++) {
+                            Login dtoModel = Utilities.generateDataAleatoriaLogin();
+                            Login login = new Login();
+                            login.setUser(dtoModel.getUser());
+                            int randomOpcion = (int) (Math.random() * 4);
+                            switch (randomOpcion) {
+                                case 0:
+                                    login.setPassword(Utilities.generateDataAleatoriaString());
+                                    break;
+                                case 1:
+                                    login.setPassword(String.valueOf(Utilities.generateDataAleatoriaInteger()));
+                                    break;
+                                case 2:
+                                    login.setPassword(String.valueOf(Utilities.generateDataAleatoriaDate()));
+                                    break;
+                                default:
+                                    login.setPassword(
+                                            (String.valueOf(Utilities.generateDataAleatoriaDate()) + Utilities.generateDataAleatoriaInteger() + Utilities.generateDataAleatoriaString()));
+
+                            }
+                            loginAleatoria.add(login);
+                        }
+
+
 
 ### Oráculos
 
