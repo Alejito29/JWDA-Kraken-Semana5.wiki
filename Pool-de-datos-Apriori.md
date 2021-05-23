@@ -20,9 +20,10 @@ Archivo de configuracion **Config.Properties** En este caso archivo se ubica las
 
 ![propertiesJPG](https://user-images.githubusercontent.com/78820446/119267560-d101de00-bbb4-11eb-8e49-357d2307a28b.JPG)
 
-Programa en ejecucion 
+Antes de la ejecucion del programa 
+![Test](https://user-images.githubusercontent.com/78820446/119267648-2a6a0d00-bbb5-11eb-941e-13fd222cc6c5.JPG)
 
-
+Despues de la ejecucion del programa 
 
 
 ### Oráculos
