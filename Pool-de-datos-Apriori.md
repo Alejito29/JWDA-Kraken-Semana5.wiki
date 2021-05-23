@@ -48,6 +48,10 @@ Este proyecto fue desarrollado con java 1.7 y maven, una ves clone el repo **htt
 
 ![Utilitdades](https://user-images.githubusercontent.com/78820446/119270724-a703e800-bbc3-11eb-9e45-f813861b1ee5.JPG)
 
+* En la clase modelo encontra las entidades que son mapedas adcionar equivalentes a las clases 
+
+![modelo](https://user-images.githubusercontent.com/78820446/119270751-c9960100-bbc3-11eb-813f-a453b65d78a0.JPG)
+
 
 ### Oráculos
 
