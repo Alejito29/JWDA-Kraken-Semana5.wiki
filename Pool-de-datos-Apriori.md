@@ -18,6 +18,9 @@ Ambos archivos de datos se generaron en formato JSON y se guardaron en la carpet
 
 Archivo de configuracion **Config.Properties** En este caso archivo se ubica las propiedades que van ser modificadas acorde  con el test escogido, adicional los parametros.
 
+![propertiesJPG](https://user-images.githubusercontent.com/78820446/119267560-d101de00-bbb4-11eb-8e49-357d2307a28b.JPG)
+
+Programa en ejecucion 
 
 
 
