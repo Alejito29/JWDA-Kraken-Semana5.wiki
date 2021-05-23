@@ -14,10 +14,16 @@ Igualmente en Mockaroo, asignamos una API al esquema creado para que podamos con
 
 El script **readmockaroo.py** consulta los datos de la API, lee la información del archivo "credentials.json", y genera el archivo **kraken_properties_mockaroo.json** el cual contiene las credenciales de accesso a Ghost e inicializa las variables con datos que se generan de forma aleatoria en Mockaroo. 
 
+![image](https://user-images.githubusercontent.com/78655008/119274355-16ce9e80-bbd5-11eb-8831-80bc8974bdcd.png)
+
 ### Formato de archivos de datos
 
 A continuación se muestra un ejemplo del archivo "kraken_properties_mockaroo.json", el cual se modifica cada que hace un llamado al script "readmockaroo.py"
 
-![image](https://user-images.githubusercontent.com/78655008/119268509-f09b0580-bbb8-11eb-8b4b-bda1cb74ba07.png)
+![image](https://user-images.githubusercontent.com/78655008/119274338-fc94c080-bbd4-11eb-8098-a4376a39c9db.png)
 
 ### Oráculos
+
+Se realizó una validación de los límites de algunos de los escenarios de pruebas para la defición del oráculo, los cuales se muestran en la siguiente tabla
+
+![image](https://user-images.githubusercontent.com/78655008/119274359-1b935280-bbd5-11eb-858b-2be6cd491b64.png)
