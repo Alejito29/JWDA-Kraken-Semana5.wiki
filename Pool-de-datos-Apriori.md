@@ -1,6 +1,6 @@
 ### Escenarios
 
-La estrategia **Pool A-priori**  se uso JAVA adicional la herramienta de **https://www.mockaroo.com/** para la generacion de los archivos que se hiba usar en el programa para crear los test case con la data obtenida a traves de un random que permitia escoger x archivo acorde con el aleatorio.
+La estrategia **Pool A-priori**  se uso JAVA adicional la herramienta de **https://www.mockaroo.com/** para la generacion de los archivos que se iba usar en el programa para crear los test case con la data obtenida a traves de un random que permitia escoger x archivo acorde con el aleatorio.
 
 ### Generación de datos con Mockaroo
 
